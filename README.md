@@ -89,12 +89,12 @@ Without Cloudinary variables, uploaded JPEG, PNG, WEBP, and GIF images up to 3 M
 3. Use `npm install` as the build command and `npm start` as the start command.
 4. Add `MONGO_URI`, `JWT_SECRET`, and `CLIENT_URL=https://society.vercel.app`.
 5. Optionally add Cloudinary variables.
-6. Deploy and test `https://your-render-service.onrender.com/api/posts`.
+6. Deploy and test `https://society-yhm8.onrender.com/api/posts`.
 
 ## Vercel Frontend Deployment
 
 1. Import the repository in Vercel.
 2. Set the root directory to `frontend`.
-3. Set `VITE_API_URL=https://society-api.onrender.com/api`.
+3. Set `VITE_API_URL=https://society-yhm8.onrender.com/api`.
 4. Deploy.
 5. Confirm the backend `CLIENT_URL` exactly matches `https://society.vercel.app`.
