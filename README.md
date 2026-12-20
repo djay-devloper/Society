@@ -95,6 +95,6 @@ Without Cloudinary variables, uploaded JPEG, PNG, WEBP, and GIF images up to 3 M
 
 1. Import the repository in Vercel.
 2. Set the root directory to `frontend`.
-3. Set `VITE_API_URL=https://society-yhm8.onrender.com/api`.
+3. Vercel uses the production API URL in `frontend/.env.production` by default. You can also set `VITE_API_URL=https://society-yhm8.onrender.com/api` in Vercel's Environment Variables.
 4. Deploy.
 5. Confirm the backend `CLIENT_URL` exactly matches `https://society.vercel.app`.

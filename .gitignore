@@ -11,6 +11,7 @@ coverage/
 .env
 .env.*
 !.env.example
+!frontend/.env.production
 
 # Logs and package-manager debug output
 *.log
